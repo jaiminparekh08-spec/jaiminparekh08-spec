@@ -1,47 +1,67 @@
-# Hi, I'm Jaimin T. Parekh 👋
+# Jaimin T. Parekh
 
-### Aspiring AI/ML Associate | Python Developer | Data Analyst
+**AI & Machine Learning · Python Development · Data Analytics**
 
-I am a final-year **B.C.A. (Artificial Intelligence & Data Analytics) Honours** student at **Vivekanand College for Advance Computer & Information Science**, affiliated with VNSGU, expected to graduate in **2027**.
+I am a B.C.A. (Artificial Intelligence & Data Analytics) Honours student with an interest in building practical AI applications, developing reliable Python tools, and turning data into useful insights.
 
-I enjoy building practical applications using Python, Machine Learning, Deep Learning, and Generative AI. I am currently looking for an **internship or entry-level opportunity** where I can apply my skills, learn from experienced teams, and contribute to real-world projects.
+I am working toward opportunities in AI/ML, Python development, and data analytics while continuing to explore generative AI and agentic systems.
 
-## 🚀 Featured Project
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 
-### AI Detector – AI-Generated Image & Video Detection System
+## Featured project
 
-A deep learning-based web application designed to classify images and videos as real or AI-generated.
+### AI Detector | AI-generated image and video detection
 
-- Built image classification using **CNN** and video classification using **CNN-LSTM** models.
-- Added prediction confidence scores, media uploads, and user authentication.
-- Implemented secure scan history and a dashboard for viewing detection results and statistics.
-- Developed REST APIs with **Flask** to connect trained models to the **Streamlit** application.
+A deep learning web application designed to classify images and videos as real or AI-generated.
 
-**Technologies:** Python, TensorFlow, Keras, OpenCV, Flask, Streamlit, SQLite, NumPy, Pandas, Werkzeug.
+| Component | Implementation |
+| --- | --- |
+| Image classification | CNN |
+| Video classification | CNN-LSTM |
+| Model integration | Flask REST APIs |
+| User interface | Streamlit |
+| Application features | Media uploads, confidence scores, authentication, scan history and results dashboard |
 
-## 🧰 Technical Skills
+**Stack:** Python, TensorFlow, Keras, OpenCV, Flask, Streamlit, SQLite, NumPy, Pandas, Werkzeug.
 
-- **Programming:** Python, C, SQL, R, Java, JavaScript, HTML, CSS
-- **AI & Machine Learning:** Machine Learning, Deep Learning, Artificial Neural Networks, CNN, Generative AI, LLMs, Prompt Engineering
-- **AI Frameworks & Tools:** TensorFlow, Keras, PyTorch, Scikit-learn, Hugging Face, Ollama, LangChain, CrewAI, AutoGen
-- **Python & Web Frameworks:** NumPy, Pandas, Matplotlib, Flask, FastAPI, Streamlit, Gradio
-- **Data & Analytics:** Data Cleaning, Data Analysis, Data Visualization, Power BI, Tableau, MS Excel, MySQL, SQLite
-- **Tools & Platforms:** Google Colab, VS Code, Linux, JSON, Bootstrap
+## Technical skills
 
-## 🎓 Education
+| Area | Technologies and concepts |
+| --- | --- |
+| Programming | Python, C, SQL, R, Java, JavaScript, HTML, CSS |
+| AI & ML | Machine Learning, Deep Learning, ANN, CNN, Generative AI, LLMs, Prompt Engineering |
+| AI frameworks | TensorFlow, Keras, PyTorch, Scikit-learn, Hugging Face, Ollama, LangChain, CrewAI, AutoGen |
+| Application development | Flask, FastAPI, Streamlit, Gradio, Bootstrap |
+| Data & visualization | NumPy, Pandas, Matplotlib, Power BI, Tableau, Excel, MySQL, SQLite |
+| Development tools | GitHub, VS Code, Google Colab, Linux, JSON |
+
+## Current interests
+
+- Generative AI and LLM-powered applications
+- Multi-agent AI systems and intelligent automation
+- Computer vision and deep learning
+- Data analysis and visualization
+
+## Education
 
 **B.C.A. (Artificial Intelligence & Data Analytics) — Honours**  
-Vivekanand College for Advance Computer & Information Science (Affiliated to VNSGU)  
-Currently in Semester 6 | Expected Graduation: 2027
+Expected graduation: 2027
 
-## 🤝 Soft Skills
+## Professional strengths
 
-Teamwork & Collaboration · Communication & Presentation · Problem Solving · Critical Thinking · Technical Documentation · Time Management
+Problem solving · Team collaboration · Communication · Technical documentation · Critical thinking · Time management
 
-## 📌 Career Interests
+## Connect
 
-AI/ML Associate · Python Developer · Data Analyst · Generative AI / LLM Application Development
+Open to learning, collaborating on AI projects, and exploring internship and entry-level opportunities.
+
+[View my GitHub repositories](https://github.com/jaiminparekh08-spec?tab=repositories)
 
 ---
 
-*Thanks for visiting my profile! I’m always interested in learning, building useful projects, and connecting with people in technology.*
+*Building practical skills through continuous learning and hands-on projects.*
